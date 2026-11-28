@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "matrixkit"
+version = "0.1.0"
+description = "Pure-Python linear algebra CLI: determinant, inverse, rank, RREF, QR/LU decomposition, multiplication and Ax=b solver. Zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["linear-algebra", "matrix", "rref", "qr", "solver", "cli"]
+
+[project.scripts]
+matrixkit = "matrixkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["matrixkit*"]
